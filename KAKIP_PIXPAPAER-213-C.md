@@ -5,8 +5,8 @@
 | Item | Value |
 |---|---|
 | Board | [Kakip AI SBC (Renesas RZ/V2H)](https://www.kakip.ai/) |
-| Tested | kernel 5.10 (6.1: not tested yet) |
-| Interface | `/dev/spidev0.0` + 3 GPIOs on `gpiochip0` |
+| Tested | kernel 5.10 (`/dev/spidev0.0`), kernel 6.1 / Ubuntu 26.04 (`/dev/spidev1.0`) |
+| Interface | header SPI + 3 GPIOs on the RZ/V2H pinctrl (`10410000.pinctrl`) |
 | Demo source | [pixpaper-213-c-test-kakip.c](https://github.com/open-ep/linux-user-space-examples/blob/master/2.13/color/spi/pixpaper-213-c-test-kakip.c) |
 
 ## 1. Wiring
@@ -33,10 +33,17 @@ Power the board off before wiring. The panel is **3.3 V only** — never use a 5
 
 ## 2. Enable SPI
 
-The stock device tree enables `&spi0` (RSPI0, pins P9_0–P9_3) but has no device on it.
-Add a `spidev` child node, rebuild the dtb, and boot with it.
+**Kernel 6.1 (Ubuntu 26.04 image):** the header SPI is bus 1 and is enabled by a device tree overlay that ships on the boot partition. Turn it on once from Linux, then reboot:
 
-1. In the kernel source, open `arch/arm64/boot/dts/renesas/kakip-es1.dts`, find the existing `&spi0 { ... };` node, and add the `spi@0` block inside it:
+```bash
+sudo fw_setenv boot_fdt_overlay yes
+sudo fw_setenv fdt_overlay_files r9a09g057h48-kakip-rspi0
+sudo reboot
+```
+
+**Check:** `ls /dev/spidev1.0`.
+
+**Kernel 5.10:** the stock device tree enables `&spi0` but has no device on it. In `arch/arm64/boot/dts/renesas/kakip-es1.dts`, add the `spi@0` block inside the existing `&spi0` node:
 
 ```dts
 &spi0 {
@@ -51,21 +58,19 @@ Add a `spidev` child node, rebuild the dtb, and boot with it.
 };
 ```
 
-2. Rebuild the dtb (`make dtbs`), copy `kakip-es1.dtb` over the one in `/boot` on the rootfs, reboot.
-
-**Check:** `ls /dev/spidev0.0` prints `/dev/spidev0.0`.
+Rebuild the dtb (`make dtbs`), copy `kakip-es1.dtb` over the one in `/boot`, reboot. **Check:** `ls /dev/spidev0.0`.
 
 ## 3. Build and run the demo
 
-> Needs **libgpiod 1.x** — check with `gpioinfo --version` (must say `v1.x`). With libgpiod 2.x the build fails — see Troubleshooting.
+Works with libgpiod **1.x or 2.x**. The demo includes `common/gpiod_compat.h`, so clone the repo instead of downloading one file:
 
 ```bash
-sudo apt install -y gcc wget gpiod libgpiod-dev
-mkdir -p ~/pixpaper-213c && cd ~/pixpaper-213c
-BASE=https://raw.githubusercontent.com/open-ep/linux-user-space-examples/master/2.13/color/spi
-wget $BASE/pixpaper-213-c-test-kakip.c $BASE/png_HEX.h
+sudo apt install -y gcc git libgpiod-dev
+git clone https://github.com/open-ep/linux-user-space-examples.git
+cd linux-user-space-examples/2.13/color/spi
 gcc -o epd_test pixpaper-213-c-test-kakip.c -lgpiod
-sudo ./epd_test
+sudo ./epd_test                    # kernel 6.1: /dev/spidev1.0 (default)
+sudo ./epd_test /dev/spidev0.0     # kernel 5.10
 ```
 
 ## 4. Expected result
@@ -78,7 +83,7 @@ https://github.com/user-attachments/assets/9bc75d90-b77c-44e8-84ba-26e8f9112780
 
 ```bash
 sudo apt install -y python3-opencv
-wget $BASE/png2epd.py
+# in linux-user-space-examples/2.13/color/spi
 # save your picture as test.png: exactly 250 × 122 px (landscape)
 python3 png2epd.py                    # test.png → png_HEX.h
 gcc -o epd_test pixpaper-213-c-test-kakip.c -lgpiod && sudo ./epd_test
@@ -90,9 +95,10 @@ gcc -o epd_test pixpaper-213-c-test-kakip.c -lgpiod && sudo ./epd_test
 
 | Symptom | Fix |
 |---|---|
-| `/dev/spidev0.0` missing | SPI is not enabled → redo step 2 and reboot. |
-| Compile error `implicit declaration of function 'gpiod_chip_open_by_name'` | Your OS has libgpiod 2.x. Use an image with libgpiod 1.x. |
-| `Failed to request GPIO` / line busy | Another driver owns P7_4/P10_7/P11_3. `gpioinfo gpiochip0` shows the user. If you rewire, edit `EPD_DC_PIN` / `EPD_RST_PIN` / `EPD_BUSY_PIN` in the `.c`. |
+| `/dev/spidevN.0` missing | SPI is not enabled → redo step 2 and reboot. |
+| `Error opening SPI device` | Pass the device you have: `ls /dev/spidev*`, then `sudo ./epd_test /dev/spidevB.C`. |
+| `gpiod_compat.h: No such file` | You downloaded only the `.c`. Build inside the cloned repo (step 3). |
+| `Error requesting GPIO lines` | Another driver owns P7_4/P10_7/P11_3. `gpioinfo` shows the user. If you rewire, edit `EPD_DC_PIN` / `EPD_RST_PIN` / `EPD_BUSY_PIN` in the `.c`. |
 | Runs, but the screen never changes | Check 3V3 and GND first, then that MOSI and SCK are not swapped. |
 | Hangs at 100 % CPU, no flashing | BUSY or RST# wire is loose (BUSY idles high, low = busy). |
 
