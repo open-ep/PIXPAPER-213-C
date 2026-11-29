@@ -8,7 +8,7 @@
 | Toolchain | VS Code + official *Raspberry Pi Pico* extension (Windows / Linux / macOS) |
 | Source | [meteorTriangle/EPDA0213E5_4C](https://github.com/meteorTriangle/EPDA0213E5_4C) |
 
-> Using Zephyr instead? See the [W6300-EVB-Pico2 / Pico 2 Zephyr guide](ZEPHYR-W6300-EVB-PICO2_PIXPAPAER-213-C.md) — it uses **different pins** (GP2–GP7).
+> Using Zephyr instead? See the [W6300-EVB-Pico2 / Pico 2 Zephyr guide](ZEPHYR-W6300-EVB-PICO2_PIXPAPER-213-C.md) — it uses **different pins** (GP2–GP7).
 
 ## 1. Wiring
 

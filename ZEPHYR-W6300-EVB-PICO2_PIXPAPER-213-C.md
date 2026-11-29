@@ -12,7 +12,7 @@
 The sample only uses GP2–GP7 and never touches the W6300 chip, so a bare Pico 2 works the same.
 It alternates a bundled picture and a 4-colour bar pattern every 30 s. The image is 7750 B (0.4 % of the 2 MB flash).
 
-> Using the Pico SDK instead? See the [Pico guide](RPI-PICO_PIXPAPAER-213-C.md) — it uses **different pins** (GP16–GP21).
+> Using the Pico SDK instead? See the [Pico guide](RPI-PICO_PIXPAPER-213-C.md) — it uses **different pins** (GP16–GP21).
 
 ## 1. Wiring
 

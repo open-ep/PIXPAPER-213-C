@@ -103,7 +103,7 @@ The panel has only black / white / yellow / red. Dithering fakes orange (red+yel
 
 ## Zephyr?
 
-Not for this panel on this board: one 4-colour frame (7750 B) does not fit in 16 KB flash next to Zephyr. The mono [PIXPAPER-213-M](https://github.com/open-ep/PIXPAPER-213-M/blob/main/UIAP-CH32V003_PIXPAPAER-213-M.md) runs on Zephyr here. For the 4-colour panel on Zephyr, use the [W6300-EVB-Pico2 guide](ZEPHYR-W6300-EVB-PICO2_PIXPAPAER-213-C.md).
+Not for this panel on this board: one 4-colour frame (7750 B) does not fit in 16 KB flash next to Zephyr. The mono [PIXPAPER-213-M](https://github.com/open-ep/PIXPAPER-213-M/blob/main/UIAP-CH32V003_PIXPAPER-213-M.md) runs on Zephyr here. For the 4-colour panel on Zephyr, use the [W6300-EVB-Pico2 guide](ZEPHYR-W6300-EVB-PICO2_PIXPAPER-213-C.md).
 
 ## Contributors
 

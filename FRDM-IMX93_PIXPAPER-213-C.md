@@ -9,7 +9,7 @@
 | Interface | `/dev/spidev0.0` + 3 GPIOs on `gpiochip0` |
 | Demo source | [pixpaper-213-c-test-frdm-imx93.c](https://github.com/open-ep/linux-user-space-examples/blob/master/2.13/color/spi/pixpaper-213-c-test-frdm-imx93.c) |
 
-> Want to drive the panel from the Cortex-M33 core instead? See the [FRDM-IMX93 M33 guide](FRDM-IMX93-M33_PIXPAPAER-213-C.md). Do not run both at the same time — they use the same pins.
+> Want to drive the panel from the Cortex-M33 core instead? See the [FRDM-IMX93 M33 guide](FRDM-IMX93-M33_PIXPAPER-213-C.md). Do not run both at the same time — they use the same pins.
 
 ## 1. Wiring
 

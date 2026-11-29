@@ -13,7 +13,7 @@ The panel is driven by the **Cortex-M33** core (FreeRTOS). Linux on the Cortex-A
 ## Before you start
 
 - Linux must expose the M33: `ls /sys/class/remoteproc/remoteproc0` must exist. If not, boot a device tree with M33 / rpmsg support.
-- Linux must **not** use LPSPI3 or GPIO2_IO00/05/26. Do not run the [A55 Linux guide](FRDM-IMX93_PIXPAPAER-213-C.md) at the same time — it uses the same pins.
+- Linux must **not** use LPSPI3 or GPIO2_IO00/05/26. Do not run the [A55 Linux guide](FRDM-IMX93_PIXPAPER-213-C.md) at the same time — it uses the same pins.
 
 ## 1. Wiring
 

@@ -146,11 +146,11 @@ User-space drivers provide direct application control without kernel modificatio
 
 | Manufacturer | Board / SoC | Porting Guide | Status |
 |:------------|:-----------|:--------------|:------:|
-| **Renesas** | KAKIP SBC (RZ/V2H) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/KAKIP_PIXPAPAER-213-C.md) | ✅ |
-| **NXP** | PANZER-PLUS (IMX8MP) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/PANZER-PLUS_PIXPAPAER-213-C.md) | ✅ |
-| **NXP** | FRDM-IMX93 (IMX93) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/FRDM-IMX93_PIXPAPAER-213-C.md) | ✅ |
-| **Telechips** | TOPST D3-G (Dolphin 3M) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/D3-G_PIXPAPAER-213-C.md) | ✅ |
-| **Rockchip** | CUBE-RK3588 (RK3588) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/CUBE-RK3588_PIXPAPAER-213-C.md) | ✅ |
+| **Renesas** | KAKIP SBC (RZ/V2H) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/KAKIP_PIXPAPER-213-C.md) | ✅ |
+| **NXP** | PANZER-PLUS (IMX8MP) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/PANZER-PLUS_PIXPAPER-213-C.md) | ✅ |
+| **NXP** | FRDM-IMX93 (IMX93) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/FRDM-IMX93_PIXPAPER-213-C.md) | ✅ |
+| **Telechips** | TOPST D3-G (Dolphin 3M) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/D3-G_PIXPAPER-213-C.md) | ✅ |
+| **Rockchip** | CUBE-RK3588 (RK3588) | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/CUBE-RK3588_PIXPAPER-213-C.md) | ✅ |
 
 ### 🖥️ MPU Platforms (ARM32)
 
@@ -172,7 +172,7 @@ User-space drivers provide direct application control without kernel modificatio
 
 | Manufacturer | Board | Porting Guide | Status |
 |:------------|:------|:--------------|:------:|
-| **Raspberry Pi** | Raspberry Pi 2 Model B | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/RPI2_PIXPAPAER-213-C.md) | ✅ |
+| **Raspberry Pi** | Raspberry Pi 2 Model B | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/RPI2_PIXPAPER-213-C.md) | ✅ |
 
 ### 🔧 MCU / RTOS Platforms
 
@@ -213,10 +213,10 @@ User-space drivers provide direct application control without kernel modificatio
 
 | Manufacturer | Board / Core | Runtime | Porting Guide | Status |
 |:------------|:------------|:--------|:--------------|:------:|
-| **Raspberry Pi** | Raspberry Pi Pico / Pico 2 | Arduino | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/RPI-PICO_PIXPAPAER-213-C.md) | ✅ |
-| **NXP** | FRDM-IMX93 (M33 Core) | FreeRTOS | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/FRDM-IMX93-M33_PIXPAPAER-213-C.md) | ✅ |
-| **UIAP** | UIAPduino Pro Micro CH32V003 (RISC-V) | Arduino | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/UIAP-CH32V003_PIXPAPAER-213-C.md) · [💻 Sketches](https://github.com/open-ep/arduino-user-space-examples/tree/main/uiap/pixpaper-213-c) | ✅ |
-| **WIZnet** | W6300-EVB-Pico2 / Raspberry Pi Pico 2 (RP2350) | Zephyr | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/ZEPHYR-W6300-EVB-PICO2_PIXPAPAER-213-C.md) | ✅ |
+| **Raspberry Pi** | Raspberry Pi Pico / Pico 2 | Arduino | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/RPI-PICO_PIXPAPER-213-C.md) | ✅ |
+| **NXP** | FRDM-IMX93 (M33 Core) | FreeRTOS | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/FRDM-IMX93-M33_PIXPAPER-213-C.md) | ✅ |
+| **UIAP** | UIAPduino Pro Micro CH32V003 (RISC-V) | Arduino | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/UIAP-CH32V003_PIXPAPER-213-C.md) · [💻 Sketches](https://github.com/open-ep/arduino-user-space-examples/tree/main/uiap/pixpaper-213-c) | ✅ |
+| **WIZnet** | W6300-EVB-Pico2 / Raspberry Pi Pico 2 (RP2350) | Zephyr | [📄 Guide](https://github.com/open-ep/PIXPAPER-213-C/blob/main/ZEPHYR-W6300-EVB-PICO2_PIXPAPER-213-C.md) | ✅ |
 
 ---
 
