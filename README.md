@@ -7,8 +7,10 @@
 
 ![Version](https://img.shields.io/badge/version-1.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-ARM%20%7C%20RISC--V-green.svg)
-![License](https://img.shields.io/badge/license-GPLv2-orange.svg)
+![License](https://img.shields.io/badge/license-GPLv3-orange.svg)
 ![Status](https://img.shields.io/badge/status-Production%20Ready-brightgreen.svg)
+
+**[Buy PIXPAPER-213-C at open-ep.org](https://www.open-ep.org/shop.html?ref=gh-213c#pix-213-c)** · In Japan: [Robostadion](https://robostadion.com)
 
 </div>
 
@@ -16,7 +18,7 @@
 
 ## 🎯 Product Overview
 
-**Open-EP** introduces **PIXPAPER-213-C** - A professional-grade 2.13 inch 4-color Electronic Paper Display module developed in collaboration with **Triangle Alien Studio**. This prototype showcases exceptional craftsmanship and superior hardware quality, featuring an SPI interface fully compatible with worldwide embedded devices.
+**Open-EP** introduces **PIXPAPER-213-C** - A professional-grade 2.13 inch 4-color Electronic Paper Display module developed in collaboration with **Triangle Alien Studio**. The module showcases exceptional craftsmanship and superior hardware quality, featuring an SPI interface fully compatible with worldwide embedded devices.
 
 <table>
 <tr>
@@ -254,12 +256,12 @@ Kernel-space reliability with proper error handling
 | Platform | Board | Architecture | DRM Driver Status | Kernel type |
 |:---------|:------------|:------------|:-----------------|:----------------|
 | **IMX95** | LEC-IMX95 | ARM64 | 📝 Planned | Vendor Kernel 6.12↑ |
-| **IMX93** | FRDM-IMX93 | ARM64 | ✅ Ready,[📄 Guide]() | Vendor Kernel 6.12↑ |
-| **RZ/V2H** | KAKIP | ARM64 | ✅ Ready, [📄 Guide]() | Vendor Kernel 5.10 |
+| **IMX93** | FRDM-IMX93 | ARM64 | ✅ Ready | Vendor Kernel 6.12↑ |
+| **RZ/V2H** | KAKIP | ARM64 | ✅ Ready | Vendor Kernel 5.10 |
 | **RK3588** | CUBE-RK3588 | ARM64 | 📝 Planned | TBD |
-| **Raspberry Pi** | PI 2 | ARM32 | ✅ Ready,[📄 Guide]() | Mainline Kernel 6.18↑ |
+| **Raspberry Pi** | PI 2 | ARM32 | ✅ Ready | Mainline Kernel 6.18↑ |
 
-> **Note:** DRM drivers are currently under active development. Contact us for early access programs.
+> **Note:** Platforms marked Planned are under development. Write to support@open-ep.org if you need one sooner.
 
 ---
 
@@ -333,15 +335,13 @@ Have a unique application in mind? We'd love to collaborate!
 ### Stay Connected
 
 [![GitHub Issues](https://img.shields.io/badge/Issues-Report%20Bug-red.svg)](https://github.com/open-ep/PIXPAPER-213-C/issues)
-[![GitHub Discussions](https://img.shields.io/badge/Discussions-Join%20Community-blue.svg)](https://github.com/open-ep/PIXPAPER-213-C/discussions)
-[![Documentation](https://img.shields.io/badge/Docs-Wiki-green.svg)](https://github.com/open-ep/PIXPAPER-213-C/wiki)
 
 </div>
 
 ### 📬 Get Help
 
-- **Technical Issues:** [Open an Issue](https://github.com/open-ep/PIXPAPER-213-C/issues)
-- **Feature Requests:** [Start a Discussion](https://github.com/open-ep/PIXPAPER-213-C/discussions)
+- **Bugs and Feature Requests:** [Open an Issue](https://github.com/open-ep/PIXPAPER-213-C/issues)
+- **Buy:** [open-ep.org shop](https://www.open-ep.org/shop.html?ref=gh-213c#pix-213-c) · Japan: [Robostadion](https://robostadion.com)
 - **Commercial Inquiries:** support@open-ep.org
 
 ---
@@ -354,6 +354,6 @@ Have a unique application in mind? We'd love to collaborate!
 
 Made with ❤️ for the Embedded Community
 
-**[Documentation](https://github.com/open-ep/PIXPAPER-213-C/wiki)** • **[Examples](https://github.com/open-ep/linux-user-space-examples/tree/master/2.13/color)**
+**[Buy](https://www.open-ep.org/shop.html?ref=gh-213c#pix-213-c)** • **[Examples](https://github.com/open-ep/linux-user-space-examples/tree/master/2.13/color)**
 
 </div>
